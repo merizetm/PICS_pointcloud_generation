@@ -3,15 +3,15 @@
 <h1>Point cloud generation for PICS</h1>
 <!-- Author's and affliation -->
     <p class="authors">
-      <a href="https://www.linkedin.com/in/maxime-m%C3%A9rizette-b68824350/"><b>Mérizette Maxime</b></a><sup>1,2,3</sup>,
-      <a href="https://nicolas.audebert.at/"><b>Nicolas Audebert</b></a><sup>1,3</sup>,
+      <a href="https://www.linkedin.com/in/maxime-m%C3%A9rizette-b68824350/"><b>Mérizette Maxime</b></a><sup>1,2</sup>,
+      <a href="https://nicolas.audebert.at/"><b>Nicolas Audebert</b></a><sup>3</sup>,
       <a href="https://www.linkedin.com/in/pierre-kervella-145a4851/"><b>Pierre Kervella</b></a><sup>1</sup>,
       <a href="https://www.esgt.cnam.fr/recherche/personnel/jerome-verdun-718884.kjsp"><b>Jérome Verdun</b></a><sup>1</sup>
     </p>
     <p class="affiliation"><sup>1</sup> Conservatoire national des arts et métiers, GeF, UR4630, F-72000 Le Mans, France &nbsp; <br>
                           <sup>2</sup> QUARTA, F-35136 Saint Jacques de la Lande, France &nbsp; <br>
                           <sup>3</sup> Univ. Gustave Eiffel, ENSG, IGN, LASTIG, F-77454 Marne-la-Vallée, France &nbsp;</p>
-    <p class="venue"><b> Preprint</b> </p>
+    </p><p class="paper">🎉 Accepted to <b>3DV 2027</b></p>
 
 <a href="https://arxiv.org/abs/XXXX.XXXXX"><img src="https://img.shields.io/badge/arXiv-PICS-red" alt="Paper"></a>
 <a href="https://merizetm.github.io/PICS/"><img src="https://img.shields.io/badge/Project_Page-PICS-green" alt="Project page"></a>
@@ -21,7 +21,7 @@
 
 </div> <br>
 
-🎉 The official **PICS** dataset is publicly available on Hugging Face. For more details, see the accompanying paper on arXiv.
+🎉 The official **PICS** dataset is publicly available on [Hugging Face](https://huggingface.co/datasets/merizetm/PICS). For more details, see the accompanying paper on arXiv.
 
 ## 📌  Description
 
@@ -79,5 +79,5 @@ name=$(python3 -c "import json,sys; print(json.load(sys.stdin)['"${SLURM_ARRAY_T
 
 ## 💳 Credits
   * We use [blAInder](https://github.com/ln-12/blainder-range-scanner)
-  * This work was granted access to the HPC resources of IDRIS under the allocation AD011013970R[2-3] made by GENCI.
+  * This work was granted access to the HPC resources of IDRIS under the allocations AD011013970R2, AD011013970R3 and AD011016116 made by GENCI.
 
