@@ -10,10 +10,10 @@
     </p>
     <p class="affiliation"><sup>1</sup> Conservatoire national des arts et métiers, GeF, UR4630, F-72000 Le Mans, France &nbsp; <br>
                           <sup>2</sup> QUARTA, F-35136 Saint Jacques de la Lande, France &nbsp; <br>
-                          <sup>3</sup> Univ. Gustave Eiffel, ENSG, IGN, LASTIG, F-77454 Marne-la-Vallée, France &nbsp;</p>
+                          <sup>3</sup> Univ. Gustave Eiffel, Géodata Paris, IGN, LASTIG, F-77454 Marne-la-Vallée, France &nbsp;</p>
     </p><p class="paper">🎉 Accepted to <b>3DV 2027</b></p>
 
-<a href="https://arxiv.org/abs/XXXX.XXXXX"><img src="https://img.shields.io/badge/arXiv-PICS-red" alt="Paper"></a>
+<a href="https://arxiv.org/abs/2612.30678"><img src="https://img.shields.io/badge/arXiv-PICS-red" alt="Paper"></a>
 <a href="https://merizetm.github.io/PICS/"><img src="https://img.shields.io/badge/Project_Page-PICS-green" alt="Project page"></a>
 <a href="https://huggingface.co/datasets/merizetm/PICS"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-blue" alt="Dataset"></a>
 
